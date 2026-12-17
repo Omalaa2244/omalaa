@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سارة مصطفي | السيرة الذاتية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{--p:#4f46e5;--pd:#3730a3;--bg:#f8fafc;--card:#fff;--tx:#0f172a;--mu:#64748b;--bd:#e2e8f0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--tx)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:1rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.3rem;border-radius:.6rem;font-weight:700;transition:.2s;cursor:pointer}
+.btn-p{background:var(--p);color:#fff}.btn-p:hover{background:var(--pd)}
+.btn-o{border:1px solid var(--bd);background:#fff}.btn-o:hover{border-color:var(--p);color:var(--p)}
+.sec-t{font-size:1.9rem;font-weight:800;text-align:center}.sec-s{color:var(--mu);text-align:center;margin-top:.25rem}
+.tl{position:relative;border-right:2px solid #c7d2fe;padding-right:1.75rem}
+.tl-i{position:relative;margin-bottom:2rem}
+.tl-i::before{content:"";position:absolute;right:-2.2rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--p);box-shadow:0 0 0 4px #e0e7ff}
+.bar{height:8px;background:#e2e8f0;border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(270deg,var(--p),#818cf8);border-radius:99px;transition:width 1.2s ease}
+.chip{padding:.35rem .9rem;border:1px solid var(--bd);border-radius:.6rem;background:#fff;font-size:.85rem}
+.tag{font-size:.72rem;background:#eef2ff;color:var(--pd);padding:.15rem .6rem;border-radius:.4rem}
+.rv{opacity:0;transform:translateY(20px);transition:.7s}.rv.on{opacity:1;transform:none}
+.ph{width:260px;height:260px;border-radius:50%;border:6px solid #fff;box-shadow:0 0 0 2px #c7d2fe,0 20px 40px -10px rgba(79,70,229,.3);background:linear-gradient(135deg,#e0e7ff,#c7d2fe);display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:5rem;font-weight:800;color:var(--p)}
+.ph img{width:100%;height:100%;object-fit:cover}
+@media print{header,#contact,.noprint{display:none!important}.rv{opacity:1;transform:none}body{background:#fff}.bar>i{width:var(--w)!important}}
+</style>
+</head>
+<body>
+
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2 font-extrabold text-lg">
+      <span class="w-9 h-9 rounded-lg bg-indigo-600 text-white flex items-center justify-center">س</span>سارة مصطفي
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm font-semibold text-slate-600">
+      <a href="#home" class="hover:text-indigo-600">الرئيسية</a>
+      <a href="#experience" class="hover:text-indigo-600">الخبرات</a>
+      <a href="#skills" class="hover:text-indigo-600">المهارات</a>
+      <a href="#education" class="hover:text-indigo-600">التعليم</a>
+      <a href="#projects" class="hover:text-indigo-600">المشاريع</a>
+      <a href="#contact" class="hover:text-indigo-600">اتصل بي</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button onclick="window.print()" class="btn btn-p text-sm !py-2">⬇ تحميل CV</button>
+      <button id="mb" class="md:hidden text-2xl px-2" aria-label="القائمة">☰</button>
+    </div>
+  </div>
+  <nav id="mm" class="hidden md:hidden flex-col px-4 pb-3 text-sm font-semibold text-slate-600 gap-3">
+    <a href="#home">الرئيسية</a><a href="#experience">الخبرات</a><a href="#skills">المهارات</a><a href="#education">التعليم</a><a href="#projects">المشاريع</a><a href="#contact">اتصل بي</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="bg-gradient-to-b from-indigo-50/60 to-transparent">
+  <div class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-[1fr_auto] gap-10 items-center">
+    <div class="text-center md:text-right order-2 md:order-1">
+      <span class="inline-block text-xs font-bold bg-green-50 text-green-700 px-3 py-1 rounded-full mb-4">● متاحة للفرص والتعاون</span>
+      <h1 class="text-4xl md:text-5xl font-extrabold">سارة مصطفي</h1>
+      <p class="text-xl text-slate-600 mt-3 font-semibold">خريجة اقتصاد – تخصص إحصاء</p>
+      <p class="text-slate-500 mt-4 leading-8 max-w-xl md:mr-0 mx-auto">خريجة اقتصاد تخصص إحصاء، بخبرة عملية في وزارتي الري والصحة في مجال علوم الحاسوب، إضافة إلى إدارة الصفحات وكتابة المحتوى، وحاصلة على تدريب في الإسعافات الأولية.</p>
+      <div class="flex flex-wrap gap-3 mt-6 justify-center md:justify-start">
+        <a href="#contact" class="btn btn-p">✉ تواصل معي</a>
+        <a href="#projects" class="btn btn-o">عرض المشاريع</a>
+      </div>
+    </div>
+    <div class="order-1 md:order-2 mx-auto">
+      <div class="ph"><img src="logo.png" alt="سارة مصطفي" onerror="this.remove();this.parentNode.textContent='س'"></div>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-4 pb-10">
+    <div class="card grid grid-cols-2 md:grid-cols-4 text-center py-6 gap-y-6 rv">
+      <div><b class="text-3xl text-indigo-600">2</b><p class="text-sm text-slate-500">جهات حكومية</p></div>
+      <div><b class="text-3xl text-indigo-600">3</b><p class="text-sm text-slate-500">مشاريع بارزة</p></div>
+      <div><b class="text-3xl text-indigo-600">4</b><p class="text-sm text-slate-500">مهارات رئيسية</p></div>
+      <div><b class="text-3xl text-indigo-600">100%</b><p class="text-sm text-slate-500">التزام وجدية</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="max-w-3xl mx-auto px-4 py-14">
+  <h2 class="sec-t">الخبرات العملية</h2><p class="sec-s">المسيرة المهنية</p>
+  <div class="tl mt-10 rv">
+    <div class="tl-i">
+      <span class="tag">وزارة الصحة</span>
+      <h3 class="font-bold text-lg mt-1">مجال علوم الحاسوب</h3>
+      <p class="text-slate-500 text-sm leading-7 mt-1">العمل في مجال علوم الحاسوب ودعم العمليات الرقمية وإدارة البيانات داخل الوزارة.</p>
+    </div>
+    <div class="tl-i">
+      <span class="tag">وزارة الري</span>
+      <h3 class="font-bold text-lg mt-1">مجال علوم الحاسوب</h3>
+      <p class="text-slate-500 text-sm leading-7 mt-1">العمل في مجال علوم الحاسوب واستخدام الأدوات التقنية والإحصائية في المهام اليومية.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="bg-white border-y border-slate-200">
+  <div class="max-w-4xl mx-auto px-4 py-14">
+    <h2 class="sec-t">المهارات والخبرات</h2><p class="sec-s">الأدوات والمجالات التي أتقنها</p>
+    <div class="mt-10 space-y-5 rv" id="bars">
+      <div><div class="flex justify-between text-sm font-semibold mb-1"><span>علوم الحاسوب</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-1"><span>الإحصاء وتحليل البيانات</span><span>88%</span></div><div class="bar"><i data-w="88"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-1"><span>إدارة الصفحات وكتابة المحتوى</span><span>92%</span></div><div class="bar"><i data-w="92"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-1"><span>الإسعافات الأولية</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+    </div>
+    <div class="flex flex-wrap gap-2 justify-center mt-8">
+      <span class="chip">💻 علوم الحاسوب</span><span class="chip">📊 الإحصاء</span><span class="chip">📈 الاقتصاد</span><span class="chip">✍ كتابة المحتوى</span><span class="chip">📱 إدارة الصفحات</span><span class="chip">🩺 إسعافات أولية</span>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="max-w-5xl mx-auto px-4 py-14">
+  <h2 class="sec-t">التعليم والشهادات</h2><p class="sec-s">المؤهلات الأكاديمية والدورات</p>
+  <div class="grid md:grid-cols-2 gap-6 mt-10 rv">
+    <div class="card p-6">
+      <h3 class="font-bold text-lg mb-4">🎓 التعليم الأكاديمي</h3>
+      <p class="font-semibold">بكالوريوس الاقتصاد – تخصص إحصاء</p>
+      <p class="text-sm text-slate-500">كلية الاقتصاد</p>
+    </div>
+    <div class="card p-6">
+      <h3 class="font-bold text-lg mb-4">🏅 الشهادات المهنية</h3>
+      <p class="font-semibold">علوم الحاسوب</p><p class="text-sm text-slate-500 mb-3">شهادة / دورة تدريبية</p>
+      <p class="font-semibold">الإسعافات الأولية</p><p class="text-sm text-slate-500">شهادة / دورة تدريبية</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="max-w-5xl mx-auto px-4 pb-14">
+  <h2 class="sec-t">أبرز المشاريع</h2><p class="sec-s">مجموعة من الأعمال التي قمت بها</p>
+  <div class="space-y-5 mt-10">
+    <article class="card p-5 flex flex-col sm:flex-row gap-5 rv">
+      <div class="sm:w-48 h-32 rounded-xl bg-gradient-to-br from-indigo-100 to-indigo-200 flex items-center justify-center text-4xl shrink-0">📱</div>
+      <div><h3 class="font-bold text-lg">إدارة الصفحات</h3><div class="flex gap-2 my-2"><span class="tag">سوشيال ميديا</span><span class="tag">تفاعل</span></div>
+      <p class="text-sm text-slate-500 leading-7">إدارة صفحات إلكترونية وتنظيم النشر والتفاعل مع المتابعين لزيادة الوصول.</p></div>
+    </article>
+    <article class="card p-5 flex flex-col sm:flex-row gap-5 rv">
+      <div class="sm:w-48 h-32 rounded-xl bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-4xl shrink-0">✍</div>
+      <div><h3 class="font-bold text-lg">كتابة المحتوى</h3><div class="flex gap-2 my-2"><span class="tag">محتوى عربي</span><span class="tag">تحرير</span></div>
+      <p class="text-sm text-slate-500 leading-7">إعداد وكتابة محتوى متنوع بأسلوب واضح وجذاب يناسب الجمهور المستهدف.</p></div>
+    </article>
+    <article class="card p-5 flex flex-col sm:flex-row gap-5 rv">
+      <div class="sm:w-48 h-32 rounded-xl bg-gradient-to-br from-emerald-100 to-emerald-200 flex items-center justify-center text-4xl shrink-0">📊</div>
+      <div><h3 class="font-bold text-lg">تحليل البيانات الإحصائية</h3><div class="flex gap-2 my-2"><span class="tag">إحصاء</span><span class="tag">حاسوب</span></div>
+      <p class="text-sm text-slate-500 leading-7">تطبيق المعرفة الإحصائية وعلوم الحاسوب في معالجة البيانات واستخراج النتائج.</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="contact" class="max-w-5xl mx-auto px-4 pb-14">
+  <div class="rounded-2xl bg-slate-900 text-white p-8 md:p-10 rv">
+    <h2 class="text-2xl font-extrabold text-center">هل لديك مشروع أو فرصة عمل؟</h2>
+    <p class="text-slate-300 text-center mt-2">دعنا نتحدث، أرسل رسالة سريعة وسأرد عليك في أقرب وقت</p>
+    <form id="cf" class="mt-6 grid gap-3 max-w-2xl mx-auto">
+      <input id="nm" required placeholder="اسمك" class="rounded-lg px-4 py-3 text-slate-900 outline-none">
+      <input id="ms" required placeholder="أرسل رسالتك" class="rounded-lg px-4 py-3 text-slate-900 outline-none">
+      <button class="btn btn-p justify-center" type="submit">إرسال الرسالة ➤</button>
+    </form>
+    <div class="flex flex-wrap justify-center gap-x-8 gap-y-2 mt-8 text-sm text-slate-300">
+      <span>📞 <bdi>+20 000 000 0000</bdi></span><span>📍 مصر</span><span>✉ <bdi>sara@example.com</bdi></span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-slate-200 bg-white">
+  <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row gap-3 justify-between items-center text-sm text-slate-500">
+    <span>© 2026 سارة مصطفي. جميع الحقوق محفوظة</span>
+    <div class="flex gap-5"><a href="#home">الرئيسية</a><a href="#experience">الخبرات</a><a href="#skills">المهارات</a><a href="#education">التعليم</a><a href="#projects">المشاريع</a></div>
+  </div>
+</footer>
+
+<script>
+// القائمة على الهاتف
+const mm=document.getElementById('mm');
+document.getElementById('mb').onclick=()=>{mm.classList.toggle('hidden');mm.classList.toggle('flex')};
+mm.querySelectorAll('a').forEach(a=>a.onclick=()=>{mm.classList.add('hidden');mm.classList.remove('flex')});
+// ظهور تدريجي وأشرطة المهارات
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');
+e.target.querySelectorAll('[data-w]').forEach(i=>{i.style.setProperty('--w',i.dataset.w+'%');i.style.width=i.dataset.w+'%'});io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// نموذج التواصل (يفتح تطبيق البريد)
+document.getElementById('cf').onsubmit=e=>{e.preventDefault();
+const n=document.getElementById('nm').value,m=document.getElementById('ms').value;
+location.href='mailto:sara@example.com?subject='+encodeURIComponent('رسالة من '+n)+'&body='+encodeURIComponent(m)};
+</script>
+</body>
+</html>
